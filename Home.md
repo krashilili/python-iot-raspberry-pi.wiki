@@ -12,3 +12,4 @@ Welcome to the python-iot-raspberry-pi wiki!
 3. To get out of the virtual environment, you can run   
    `deactivate`
 
+## Install
